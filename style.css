@@ -1,0 +1,69 @@
+*{
+    box-sizing: border-box;
+}
+
+main{
+    width: 80%;
+    max-width: 1000px;
+    margin:0 auto;
+    display: grid;
+    grid-template-columns: 1fr 4fr;
+    grid-template-areas: 
+        "h h"
+        "n a"
+        "f f"
+    ;
+}
+
+
+header{
+    background-color: antiquewhite;
+    grid-area: h;
+}
+nav{
+    background-color: antiquewhite;
+    grid-area: n;
+}
+article{
+    background-color: rgb(255, 131, 8);
+    grid-area: a;
+    padding: 10px;
+}
+footer{
+    background-color: rgb(124, 95, 56);
+    grid-area: f;
+}
+
+nav li {
+ list-style-type: none;
+ background-color:rgb(rgb(92, 66, 66));
+ margin: 3px;
+ padding: 5px;  
+}
+
+nav a {
+    text-decoration: none; 
+}
+
+nav li:hover{
+    background-color: brown;
+}
+
+nav li:hover a{
+    color: blueviolet;
+
+}
+
+@media screen and (max-width:600px){
+    main{
+        width: 100%;
+
+        grid-template-columns: 1fr;
+        grid-template-areas: 
+            "h"
+            "n"
+            "a"
+            "f"
+        ;
+}
+}
